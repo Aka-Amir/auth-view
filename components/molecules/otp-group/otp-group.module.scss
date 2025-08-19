@@ -1,0 +1,94 @@
+// Modern OTP Group - Better-auth style
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.label {
+  font-weight: 500;
+  font-size: 14px;
+  color: #000;
+  text-align: center;
+  margin: 0;
+}
+
+.otpContainer {
+  display: flex;
+  justify-content: center;
+  gap: 12px; // Balanced spacing between inputs
+  flex-wrap: wrap;
+}
+
+.otpInput {
+  width: 48px; // Consistent with large button height
+  height: 48px;
+  text-align: center;
+  font-size: 18px; // Large enough for easy reading
+  font-weight: 600;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px; // Consistent with design system
+  background: #fff;
+  color: #000;
+  transition: all 0.15s ease-out;
+  outline: none;
+
+  &:focus {
+    border-color: #000; // Vercel signature black
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+  }
+
+  &:hover:not(:focus) {
+    border-color: #d4d4d4;
+  }
+
+  &.error {
+    border-color: #dc2626;
+    
+    &:focus {
+      border-color: #dc2626;
+      box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.1);
+    }
+  }
+}
+
+.errorText {
+  color: #dc2626;
+  font-size: 12px;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* 
+  OTP GROUP DESIGN SYSTEM
+  
+  Layout:
+  - Container: flex column with 16px gap
+  - OTP Container: centered flex row with 12px gaps
+  - 6 inputs in a row (responsive wrap on mobile)
+  
+  Input Design:
+  - Square: 48x48px (consistent with button heights)
+  - Large text: 18px, weight 600 for visibility
+  - Border: 1px solid with color transitions
+  - Radius: 6px (matches design system)
+  
+  Interaction:
+  - Focus: black border with subtle shadow
+  - Hover: lighter gray border
+  - Error: red border and shadow
+  - Fast transitions: 0.15s ease-out
+  
+  Accessibility:
+  - High contrast colors
+  - Large touch targets (48px)
+  - Clear focus indicators
+  - Semantic labels
+  
+  Responsive:
+  - Flex wrap for smaller screens
+  - Maintains usability on mobile
+  - Consistent spacing and sizing
+*/

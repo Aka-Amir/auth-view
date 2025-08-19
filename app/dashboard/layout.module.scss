@@ -1,0 +1,81 @@
+.container {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+  z-index: 0;
+}
+
+.gradient1, .gradient2 {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.5;
+  animation: dashboardFloat 8s ease-in-out infinite;
+}
+
+.gradient1 {
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(135deg, #3b82f6, #1e40af);
+  top: -200px;
+  left: -200px;
+  animation-delay: 0s;
+}
+
+.gradient2 {
+  width: 350px;
+  height: 350px;
+  background: linear-gradient(135deg, #10b981, #047857);
+  bottom: -175px;
+  right: -175px;
+  animation-delay: 4s;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  animation: dashboardSlideIn 0.8s ease-in-out;
+
+  @media (max-width: 768px) {
+    padding: 1rem;
+  }
+}
+
+@keyframes dashboardFloat {
+  0%, 100% {
+    transform: translateX(0px) translateY(0px) scale(1);
+  }
+  33% {
+    transform: translateX(30px) translateY(-30px) scale(1.05);
+  }
+  66% {
+    transform: translateX(-20px) translateY(20px) scale(0.98);
+  }
+}
+
+@keyframes dashboardSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

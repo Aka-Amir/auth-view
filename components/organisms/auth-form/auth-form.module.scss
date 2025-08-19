@@ -1,0 +1,281 @@
+// Modern Auth Form - Better-auth inspired design with RTL support
+.container {
+  width: 100%;
+  max-width: 420px; // Slightly wider for better-auth feel
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px; // Consistent with component system
+  overflow: hidden;
+  direction: rtl; // RTL support
+  
+  @media (max-width: 480px) {
+    max-width: 100%;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+  }
+}
+
+.form {
+  padding: 48px 32px 32px; // Generous top padding, balanced sides
+  
+  @media (max-width: 480px) {
+    padding: 32px 24px 24px;
+  }
+}
+
+// Header section
+.header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.title {
+  font-size: 24px; // 1.5rem
+  font-weight: 600;
+  line-height: 1.2;
+  color: #000;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.01em; // Slight tightening for modern look
+}
+
+.subtitle {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #666;
+  margin: 0;
+}
+
+// Form content
+.formContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; // Consistent spacing between form groups
+}
+
+// Error message
+.error {
+  padding: 12px 16px;
+  background-color: #fef2f2; // Light red background
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  color: #dc2626;
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+// Submit button
+.submitButton {
+  margin-top: 8px; // Extra space above submit
+  width: 100%;
+}
+
+// Back button
+.backButton {
+  margin-top: 16px;
+  width: 100%;
+}
+
+// OTP Section
+.otpSection {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  text-align: center;
+}
+
+.otpMessage {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #666;
+  margin: 0;
+}
+
+// Loading text
+.loadingText {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-top: 16px;
+}
+
+// Success container
+.successContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 32px 0;
+}
+
+.successIcon {
+  width: 64px;
+  height: 64px;
+  background: #22c55e;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.successTitle {
+  font-size: 24px;
+  font-weight: 600;
+  color: #000;
+  margin: 0;
+}
+
+.successMessage {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+// Footer section
+.footer {
+  padding: 24px 32px 32px;
+  border-top: 1px solid #f5f5f5;
+  text-align: center;
+  
+  @media (max-width: 480px) {
+    padding: 20px 24px 24px;
+  }
+}
+
+.switchText {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #666;
+  margin: 0;
+}
+
+.switchButton {
+  background: none;
+  border: none;
+  color: #000;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 4px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  
+  &:hover {
+    color: #333;
+  }
+  
+  &:focus {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+// Forgot password link
+.forgotLink {
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: none;
+  
+  &:hover {
+    color: #000;
+    text-decoration: underline;
+  }
+  
+  &:focus {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+// Demo credentials section
+.demo {
+  padding: 20px 32px 0;
+  text-align: center;
+  border-top: 1px solid #f5f5f5;
+  direction: ltr; // Keep demo credentials in LTR for readability
+  
+  @media (max-width: 480px) {
+    padding: 16px 24px 0;
+  }
+}
+
+.demoTitle {
+  font-size: 12px;
+  font-weight: 500;
+  color: #666;
+  margin: 0 0 8px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.demoCredentials {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #999;
+  margin: 0;
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+  background-color: #fafafa;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #e5e5e5;
+}
+
+/* 
+  BETTER-AUTH DESIGN PRINCIPLES
+  
+  Layout:
+  - Max width: 420px (optimal for forms)
+  - Generous padding: 48px top, 32px sides
+  - Clean sections with subtle borders
+  - Responsive design for mobile
+  
+  Typography:
+  - Title: 24px, weight 600, tight letter spacing
+  - Body: 14px for most text
+  - Subtle color hierarchy: #000 > #666 > #999
+  
+  Spacing:
+  - 32px between major sections
+  - 20px between form groups
+  - 8px for micro-spacing
+  - Consistent margins and padding
+  
+  Colors:
+  - Pure whites and blacks for contrast
+  - Subtle grays for hierarchy
+  - Light red for errors (#fef2f2 background)
+  - Minimal use of color overall
+  
+  Interaction:
+  - Underlined links with proper spacing
+  - Focus states with black outlines
+  - Hover states with subtle color changes
+  - No animations for simplicity
+  
+  Mobile:
+  - Full width on small screens
+  - Reduced padding
+  - Maintains usability and hierarchy
+  
+  Authentication UX:
+  - Clear mode switching (sign in / sign up)
+  - Helpful demo credentials
+  - Proper form validation
+  - Progressive disclosure of fields
+  - Accessible focus management
+*/

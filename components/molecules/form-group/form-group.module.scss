@@ -1,0 +1,28 @@
+// Minimal FormGroup - Better-auth style
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  // No gap - let Input component handle its own spacing
+  // No margin - let parent container handle spacing between groups
+}
+
+/* 
+  FORMGROUP DESIGN PHILOSOPHY
+  
+  Purpose:
+  - Simple wrapper for form inputs
+  - Maintains semantic structure
+  - Minimal styling to avoid conflicts
+  
+  Layout:
+  - Full width flex column
+  - No margins or gaps
+  - Let child components handle their own spacing
+  
+  Benefits:
+  - Consistent form structure
+  - Easy to style and customize
+  - Accessible markup
+  - Reusable across different form layouts
+*/

@@ -1,0 +1,212 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px; // 0.375rem - Vercel's consistent spacing
+  width: 100%;
+}
+
+.labelWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.label {
+  font-weight: 500;
+  font-size: 14px; // 0.875rem
+  line-height: 1.4;
+  color: #000;
+  margin: 0;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.required {
+  color: #dc2626;
+  font-size: 14px;
+  font-weight: 500;
+  margin-left: 2px;
+}
+
+.labelAction {
+  font-size: 12px;
+  color: #666;
+  
+  a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+    
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+  
+  button {
+    background: none;
+    border: none;
+    color: #000;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0;
+    text-decoration: underline;
+    
+    &:hover {
+      color: #333;
+    }
+  }
+}
+
+.hint {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #666;
+  margin: 0;
+  margin-top: -2px; // Tighter spacing between label and hint
+}
+
+.input {
+  // Base input styles - Vercel inspired
+  width: 100%;
+  height: 40px; // Same as medium button for consistency
+  padding: 0 12px; // 0.75rem horizontal padding
+  border: 1px solid #e5e5e5; // Light gray border
+  border-radius: 6px; // Consistent with button radius
+  font-size: 14px; // 0.875rem
+  font-family: inherit;
+  line-height: 1.4;
+  background-color: #fff;
+  color: #000;
+  outline: none;
+  transition: all 0.15s ease-out;
+  
+  // Placeholder styling
+  &::placeholder {
+    color: #666;
+    opacity: 1;
+  }
+
+  // Focus state - Vercel's signature black border
+  &:focus {
+    border-color: #000;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+  }
+
+  // Hover state - subtle border change
+  &:hover:not(:focus) {
+    border-color: #d4d4d4;
+  }
+
+  // Disabled state
+  &:disabled {
+    background-color: #fafafa;
+    border-color: #e5e5e5;
+    color: #999;
+    cursor: not-allowed;
+    
+    &::placeholder {
+      color: #ccc;
+    }
+  }
+
+  // Error state
+  &.error {
+    border-color: #dc2626; // Red for errors
+    
+    &:focus {
+      border-color: #dc2626;
+      box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.1);
+    }
+  }
+
+  // OTP variant - square inputs for codes
+  &.otp {
+    width: 48px; // Same height as large button
+    height: 48px;
+    padding: 0;
+    text-align: center;
+    font-size: 18px; // Larger for better visibility
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+}
+
+.errorText {
+  font-size: 12px; // 0.75rem - smaller for error messages
+  line-height: 1.4;
+  color: #dc2626; // Consistent with error border
+  margin: 0;
+}
+
+/* 
+  VERCEL INPUT DESIGN SYSTEM
+  
+  Structure:
+  - Container: Flex column with 6px gap
+  - Label wrapper: Flex row with space-between for label actions
+  - Label: 14px, font-weight 500, black color with optional required indicator
+  - Hint: 12px gray text for additional context
+  - Input: 40px height, 12px horizontal padding
+  - Error text: 12px, red color
+  
+  Label Features:
+  - Required indicator: Red asterisk (*) when required=true
+  - Label actions: Right-aligned content (links, buttons) for "Forgot password?" etc.
+  - Hint text: Subtle guidance text below label
+  - Proper accessibility with htmlFor and unique IDs
+  
+  Dimensions:
+  - Height: 40px (consistent with medium button)
+  - Border radius: 6px (matches button)
+  - Border width: 1px (subtle, not heavy)
+  - Padding: 0 12px (balanced spacing)
+  - Label/hint gap: 6px main, -2px for hint tightening
+  
+  Colors:
+  - Label: #000 (black)
+  - Required: #dc2626 (red)
+  - Hint: #666 (medium gray)
+  - Label action: #000 with #666 secondary text
+  - Default border: #e5e5e5 (light gray)
+  - Hover border: #d4d4d4 (slightly darker)
+  - Focus border: #000 (black - Vercel signature)
+  - Error border: #dc2626 (red)
+  - Background: #fff (white)
+  - Text: #000 (black)
+  - Placeholder: #666 (medium gray)
+  - Disabled: #fafafa background, #999 text
+  
+  Label Actions:
+  - Links: Black color, underline on hover
+  - Buttons: Minimal styling, underlined, no background
+  - 12px font size for secondary importance
+  - Hover states for interactive elements
+  
+  OTP Variant:
+  - Square: 48x48px (same as large button height)
+  - Centered text with larger font (18px)
+  - Bold weight (600) for visibility
+  - Letter spacing for better readability
+  
+  Focus Effects:
+  - Border color change to black
+  - Subtle box shadow (2px with 10% opacity)
+  - No transform animations (cleaner, less distracting)
+  
+  Accessibility:
+  - High contrast colors
+  - Clear focus indicators
+  - Proper disabled states
+  - Unique IDs automatically generated
+  - Required indicators clearly marked
+  - Label actions are keyboard accessible
+  
+  Performance:
+  - Fast transitions (0.15s ease-out)
+  - Minimal animations
+  - Hardware-accelerated properties only
+*/
